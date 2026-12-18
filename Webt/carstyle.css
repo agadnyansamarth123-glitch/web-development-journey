@@ -1,0 +1,99 @@
+.navbar{
+    height: 60px;
+    width:100%;
+    background-color: rgb(13, 13, 13);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+
+.logo{
+    height: 50px;
+    width:60px;
+ background-image: url(carlogo.jpg);
+ background-size: cover;
+}
+.navoptions a{
+    text-decoration: none;
+    color: white
+}
+.hero{
+    height: 500px;
+    width:100%;
+    text-align: left;
+    color: white;
+    background-image: url("carimg.jpg");
+    background-size: cover;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+}
+.heroText{
+ 
+ margin: 60px;
+}
+button{
+    height: 25px;
+    width: 100px;
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    padding: 5px;
+    text-align: center;
+    margin:10px;
+}
+.services{
+    height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+   
+
+}
+.card
+{
+    height: 200px;
+    width:200px;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin: 10px;
+    box-shadow: 2px 2px 4px ;
+}
+.ser{
+    text-align: center;
+}
+
+.Work{
+    height: 400px;
+    width: 100%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+.card2{
+    background-image: url("carimg.jpg");
+    height: 200px;
+    width:200px;
+}
+table{
+    height: 200px;
+    width:80%;
+    margin-left: 100px;
+    text-align: center;
+}
+
+.forma{
+    height: 300px;
+    width: 100%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+    background-color: aqua;
+}
